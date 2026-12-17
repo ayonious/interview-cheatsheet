@@ -2,9 +2,9 @@ name: Build and Lint
 
 on:
   pull_request:
-    branches: [main, master]
+    branches: [main]
   push:
-    branches: [main, master]
+    branches: [main]
 
 jobs:
   build-and-lint:

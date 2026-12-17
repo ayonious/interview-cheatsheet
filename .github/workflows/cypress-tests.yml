@@ -2,9 +2,9 @@ name: Cypress E2E Tests
 
 on:
   pull_request:
-    branches: [main, master]
+    branches: [main]
   push:
-    branches: [main, master]
+    branches: [main]
 
 jobs:
   cypress-run:
